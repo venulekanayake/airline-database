@@ -1,0 +1,16 @@
+# Database backup files
+*.bak
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# SQL Server local files
+*.mdf
+*.ldf
